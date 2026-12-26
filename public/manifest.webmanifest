@@ -1,0 +1,9 @@
+{
+  "name": "同舟共答 — SEL 共學問答",
+  "short_name": "同舟共答",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e6f7f2",
+  "theme_color": "#14b8a6"
+}

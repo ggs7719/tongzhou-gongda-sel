@@ -1,0 +1,1188 @@
+{
+  "pack_id": "taiwan-common-knowledge-demo",
+  "name": "臺灣常識（示範題庫）",
+  "version": "1.0",
+  "language": "zh-Hant",
+  "questions": [
+    {
+      "id": "tw-geo-01",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "台灣最高的山是哪一座？",
+      "options": [
+        "玉山",
+        "南湖大山",
+        "合歡山",
+        "雪山"
+      ],
+      "correct_index": 0,
+      "explanation": "玉山主峰海拔約 3,952 公尺，是台灣最高峰。",
+      "source": "內政部／玉山國家公園管理處",
+      "image_url": "",
+      "tags": [
+        "山岳"
+      ]
+    },
+    {
+      "id": "tw-geo-02",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "台灣最長的河流是哪一條？",
+      "options": [
+        "淡水河",
+        "濁水溪",
+        "大甲溪",
+        "高屏溪"
+      ],
+      "correct_index": 1,
+      "explanation": "濁水溪全長約 186 公里，是台灣最長河流。",
+      "source": "經濟部水利署",
+      "image_url": "",
+      "tags": [
+        "河流"
+      ]
+    },
+    {
+      "id": "tw-geo-03",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "台灣本島最南端在哪裡？",
+      "options": [
+        "佳樂水",
+        "貓鼻頭",
+        "鵝鑾鼻",
+        "墾丁大街"
+      ],
+      "correct_index": 2,
+      "explanation": "台灣本島最南點位於屏東鵝鑾鼻一帶。",
+      "source": "交通部觀光署",
+      "image_url": "",
+      "tags": [
+        "極點"
+      ]
+    },
+    {
+      "id": "tw-geo-04",
+      "category": "台灣地理",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "澎湖群島位於太平洋中央。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "澎湖群島位在台灣海峽中央，不在太平洋。",
+      "source": "澎湖縣政府",
+      "image_url": "",
+      "tags": [
+        "離島"
+      ]
+    },
+    {
+      "id": "tw-geo-05",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台灣最大的高山湖泊是哪一個？",
+      "options": [
+        "澄清湖",
+        "曾文水庫",
+        "石門水庫",
+        "日月潭"
+      ],
+      "correct_index": 3,
+      "explanation": "日月潭是台灣最大的高山湖泊，位於南投縣魚池鄉。",
+      "source": "日月潭國家風景區管理處",
+      "image_url": "",
+      "tags": [
+        "湖泊"
+      ]
+    },
+    {
+      "id": "tw-geo-06",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "嘉南平原主要分布在哪兩個縣市？",
+      "options": [
+        "嘉義與台南",
+        "台中與彰化",
+        "高雄與屏東",
+        "彰化與雲林"
+      ],
+      "correct_index": 0,
+      "explanation": "嘉南平原以嘉義、台南一帶為主，是台灣重要農業區。",
+      "source": "內政部國土測繪中心",
+      "image_url": "",
+      "tags": [
+        "平原"
+      ]
+    },
+    {
+      "id": "tw-geo-07",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "中央山脈與海岸山脈之間的縱谷稱為什麼？",
+      "options": [
+        "台北盆地",
+        "花東縱谷",
+        "蘭陽平原",
+        "埔里盆地"
+      ],
+      "correct_index": 1,
+      "explanation": "花東縱谷位於中央山脈與海岸山脈之間，花蓮溪與卑南溪流經。",
+      "source": "交通部觀光署花東縱谷國家風景區",
+      "image_url": "",
+      "tags": [
+        "地形"
+      ]
+    },
+    {
+      "id": "tw-geo-08",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台灣本島最北端是哪裡？",
+      "options": [
+        "鼻頭角",
+        "三貂角",
+        "富貴角",
+        "野柳岬"
+      ],
+      "correct_index": 2,
+      "explanation": "台灣本島最北點在新北市石門區的富貴角。",
+      "source": "交通部觀光署",
+      "image_url": "",
+      "tags": [
+        "極點"
+      ]
+    },
+    {
+      "id": "tw-geo-09",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "台灣土地面積大約多少平方公里？",
+      "options": [
+        "約 46,000",
+        "約 56,000",
+        "約 26,000",
+        "約 36,000"
+      ],
+      "correct_index": 3,
+      "explanation": "台灣土地面積約 36,000 平方公里。",
+      "source": "內政部",
+      "image_url": "",
+      "tags": [
+        "面積"
+      ]
+    },
+    {
+      "id": "tw-geo-10",
+      "category": "台灣地理",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "濁水溪出海口位於哪兩個縣的交界？",
+      "options": [
+        "彰化與雲林",
+        "苗栗與台中",
+        "台中與彰化",
+        "雲林與嘉義"
+      ],
+      "correct_index": 0,
+      "explanation": "濁水溪在彰化縣與雲林縣交界出海。",
+      "source": "經濟部水利署",
+      "image_url": "",
+      "tags": [
+        "河流"
+      ]
+    },
+    {
+      "id": "tw-his-01",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "台灣原住民族目前官方認定共有幾族？",
+      "options": [
+        "12 族",
+        "16 族",
+        "20 族",
+        "9 族"
+      ],
+      "correct_index": 1,
+      "explanation": "原住民族委員會目前官方認定共 16 族。",
+      "source": "原住民族委員會",
+      "image_url": "",
+      "tags": [
+        "原住民族"
+      ]
+    },
+    {
+      "id": "tw-his-02",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "鄭成功率軍來到台灣是哪一年？",
+      "options": [
+        "1861 年",
+        "1561 年",
+        "1661 年",
+        "1761 年"
+      ],
+      "correct_index": 2,
+      "explanation": "鄭成功於 1661 年率軍抵台，翌年荷蘭人投降。",
+      "source": "國立臺灣歷史博物館",
+      "image_url": "",
+      "tags": [
+        "明鄭"
+      ]
+    },
+    {
+      "id": "tw-his-03",
+      "category": "歷史文化",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "中秋節是農曆九月十五日。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "中秋節固定在農曆八月十五，象徵團圓。",
+      "source": "文化部台灣大百科",
+      "image_url": "",
+      "tags": [
+        "節慶"
+      ]
+    },
+    {
+      "id": "tw-his-04",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台灣第一座成立的國家公園是哪一座？",
+      "options": [
+        "玉山國家公園",
+        "陽明山國家公園",
+        "太魯閣國家公園",
+        "墾丁國家公園"
+      ],
+      "correct_index": 3,
+      "explanation": "墾丁國家公園於 1984 年成立，是台灣第一座國家公園。",
+      "source": "內政部國家公園署",
+      "image_url": "",
+      "tags": [
+        "國家公園"
+      ]
+    },
+    {
+      "id": "tw-his-05",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "清朝台灣建省後的第一任巡撫是誰？",
+      "options": [
+        "劉銘傳",
+        "唐景崧",
+        "邵友濂",
+        "沈葆楨"
+      ],
+      "correct_index": 0,
+      "explanation": "1885 年台灣建省，劉銘傳為首任巡撫，推動鐵路與電報等建設。",
+      "source": "國史館",
+      "image_url": "",
+      "tags": [
+        "清領"
+      ]
+    },
+    {
+      "id": "tw-his-06",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台南安平古堡的前身，荷蘭人興建時稱為什麼？",
+      "options": [
+        "億載金城",
+        "熱蘭遮城",
+        "赤崁樓",
+        "普羅民遮城"
+      ],
+      "correct_index": 1,
+      "explanation": "安平古堡前身為荷蘭人 1624 年起興建的熱蘭遮城。",
+      "source": "臺南市政府文化局",
+      "image_url": "",
+      "tags": [
+        "荷蘭時期"
+      ]
+    },
+    {
+      "id": "tw-his-07",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台灣高鐵正式通車營運是哪一年？",
+      "options": [
+        "2016 年",
+        "2004 年",
+        "2007 年",
+        "2010 年"
+      ],
+      "correct_index": 2,
+      "explanation": "台灣高鐵於 2007 年 1 月正式通車營運。",
+      "source": "台灣高速鐵路股份有限公司",
+      "image_url": "",
+      "tags": [
+        "交通史"
+      ]
+    },
+    {
+      "id": "tw-his-08",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "清廷與日本簽訂馬關條約、割讓台灣，是哪一年？",
+      "options": [
+        "1905 年",
+        "1915 年",
+        "1885 年",
+        "1895 年"
+      ],
+      "correct_index": 3,
+      "explanation": "1895 年馬關條約簽訂，台灣與澎湖割讓給日本。",
+      "source": "國史館",
+      "image_url": "",
+      "tags": [
+        "日治"
+      ]
+    },
+    {
+      "id": "tw-his-09",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "今總統府（原台灣總督府）落成於哪一年？",
+      "options": [
+        "1919 年",
+        "1929 年",
+        "1939 年",
+        "1909 年"
+      ],
+      "correct_index": 0,
+      "explanation": "台灣總督府於 1919 年落成，即今總統府。",
+      "source": "總統府",
+      "image_url": "",
+      "tags": [
+        "建築"
+      ]
+    },
+    {
+      "id": "tw-his-10",
+      "category": "歷史文化",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "霧社事件發生於哪一年？",
+      "options": [
+        "1920 年",
+        "1930 年",
+        "1940 年",
+        "1950 年"
+      ],
+      "correct_index": 1,
+      "explanation": "1930 年賽德克族莫那魯道率眾起事，史稱霧社事件。",
+      "source": "國立臺灣歷史博物館",
+      "image_url": "",
+      "tags": [
+        "原住民族"
+      ]
+    },
+    {
+      "id": "tw-sci-01",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "水的化學式是什麼？",
+      "options": [
+        "NaCl",
+        "CO2",
+        "H2O",
+        "O2"
+      ],
+      "correct_index": 2,
+      "explanation": "水由兩個氫原子與一個氧原子組成，化學式 H2O。",
+      "source": "教育部國民中小學課程綱要自然科學",
+      "image_url": "",
+      "tags": [
+        "化學"
+      ]
+    },
+    {
+      "id": "tw-sci-02",
+      "category": "自然科學",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "地球繞太陽一圈大約需要 180 天。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "地球公轉一圈約 365.25 天，因此有閏年調整。",
+      "source": "中央氣象署",
+      "image_url": "",
+      "tags": [
+        "天文"
+      ]
+    },
+    {
+      "id": "tw-sci-03",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "植物行光合作用時，主要釋放出什麼氣體？",
+      "options": [
+        "氫氣",
+        "二氧化碳",
+        "氮氣",
+        "氧氣"
+      ],
+      "correct_index": 3,
+      "explanation": "光合作用吸收二氧化碳、釋放氧氣。",
+      "source": "農業部林業及自然保育署",
+      "image_url": "",
+      "tags": [
+        "植物"
+      ]
+    },
+    {
+      "id": "tw-sci-04",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "下列哪一種是台灣特有種鳥類？",
+      "options": [
+        "藍腹鷴",
+        "家燕",
+        "綠繡眼",
+        "麻雀"
+      ],
+      "correct_index": 0,
+      "explanation": "藍腹鷴是台灣特有種鳥類，分布於中低海拔山區。",
+      "source": "農業部林業及自然保育署",
+      "image_url": "",
+      "tags": [
+        "生態"
+      ]
+    },
+    {
+      "id": "tw-sci-05",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "影響台灣的颱風大多形成於哪個海域？",
+      "options": [
+        "大西洋",
+        "西北太平洋",
+        "地中海",
+        "印度洋"
+      ],
+      "correct_index": 1,
+      "explanation": "侵台颱風多生成於西北太平洋海域。",
+      "source": "中央氣象署",
+      "image_url": "",
+      "tags": [
+        "氣象"
+      ]
+    },
+    {
+      "id": "tw-sci-06",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "人體最大的器官是什麼？",
+      "options": [
+        "心臟",
+        "肝臟",
+        "皮膚",
+        "肺臟"
+      ],
+      "correct_index": 2,
+      "explanation": "皮膚是人體面積最大的器官，具保護與調節體溫功能。",
+      "source": "衛生福利部國民健康署",
+      "image_url": "",
+      "tags": [
+        "人體"
+      ]
+    },
+    {
+      "id": "tw-sci-07",
+      "category": "自然科學",
+      "type": "true_false",
+      "difficulty": 2,
+      "question": "地震「震度」表示各地感受到的搖晃程度。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "規模表示地震釋放能量，震度表示各地搖晃程度。",
+      "source": "中央氣象署",
+      "image_url": "",
+      "tags": [
+        "地震"
+      ]
+    },
+    {
+      "id": "tw-sci-08",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "玉山主峰海拔大約多少公尺？",
+      "options": [
+        "4,052 公尺",
+        "4,152 公尺",
+        "3,852 公尺",
+        "3,952 公尺"
+      ],
+      "correct_index": 3,
+      "explanation": "玉山主峰海拔約 3,952 公尺。",
+      "source": "內政部國土測繪中心",
+      "image_url": "",
+      "tags": [
+        "山岳"
+      ]
+    },
+    {
+      "id": "tw-sci-09",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "台灣黑熊胸前最明顯的特徵是什麼？",
+      "options": [
+        "V 字形白毛",
+        "黑色條紋",
+        "紅色毛圈",
+        "白色圓斑"
+      ],
+      "correct_index": 0,
+      "explanation": "台灣黑熊胸前有白色 V 字形斑紋，是重要辨識特徵。",
+      "source": "農業部林業及自然保育署",
+      "image_url": "",
+      "tags": [
+        "生態"
+      ]
+    },
+    {
+      "id": "tw-sci-10",
+      "category": "自然科學",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "光在真空中的速度大約是每秒多少公里？",
+      "options": [
+        "3 萬公里",
+        "30 萬公里",
+        "300 萬公里",
+        "3,000 萬公里"
+      ],
+      "correct_index": 1,
+      "explanation": "光速約每秒 30 萬公里。",
+      "source": "國家科學及技術委員會科普資料",
+      "image_url": "",
+      "tags": [
+        "物理"
+      ]
+    },
+    {
+      "id": "tw-life-01",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "反詐騙諮詢專線是幾號？",
+      "options": [
+        "110",
+        "119",
+        "165",
+        "1999"
+      ],
+      "correct_index": 2,
+      "explanation": "165 是內政部警政署反詐騙諮詢專線。",
+      "source": "內政部警政署",
+      "image_url": "",
+      "tags": [
+        "防詐"
+      ]
+    },
+    {
+      "id": "tw-life-02",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "火警或緊急救護應該打幾號？",
+      "options": [
+        "165",
+        "0800",
+        "110",
+        "119"
+      ],
+      "correct_index": 3,
+      "explanation": "119 為消防與緊急救護專線；110 為警察報案專線。",
+      "source": "內政部消防署",
+      "image_url": "",
+      "tags": [
+        "緊急"
+      ]
+    },
+    {
+      "id": "tw-life-03",
+      "category": "生活常識",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "紅燈停、綠燈行，是基本的交通號誌規則。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "遵守號誌是行人與駕駛共同的基本規則。",
+      "source": "交通部公路局",
+      "image_url": "",
+      "tags": [
+        "交通"
+      ]
+    },
+    {
+      "id": "tw-life-04",
+      "category": "生活常識",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "騎乘機車時，騎士與乘客都應戴安全帽。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "機車騎士與附載乘客依法都須戴安全帽。",
+      "source": "交通部公路局",
+      "image_url": "",
+      "tags": [
+        "交通"
+      ]
+    },
+    {
+      "id": "tw-life-05",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台灣身分證字號共有幾碼？",
+      "options": [
+        "10 碼",
+        "12 碼",
+        "8 碼",
+        "9 碼"
+      ],
+      "correct_index": 0,
+      "explanation": "身分證字號由 1 個英文字母加 9 個數字，共 10 碼。",
+      "source": "內政部戶政司",
+      "image_url": "",
+      "tags": [
+        "證件"
+      ]
+    },
+    {
+      "id": "tw-life-06",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "台灣統一發票每幾個月開獎一次？",
+      "options": [
+        "1 個月",
+        "2 個月",
+        "3 個月",
+        "6 個月"
+      ],
+      "correct_index": 1,
+      "explanation": "統一發票每 2 個月開獎一次，單月 25 日開獎。",
+      "source": "財政部賦稅署",
+      "image_url": "",
+      "tags": [
+        "發票"
+      ]
+    },
+    {
+      "id": "tw-life-07",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "成人 CPR 胸外按壓速率建議為每分鐘幾下？",
+      "options": [
+        "180–200 下",
+        "60–80 下",
+        "100–120 下",
+        "140–160 下"
+      ],
+      "correct_index": 2,
+      "explanation": "成人 CPR 按壓速率為每分鐘 100–120 下，深度 5–6 公分。",
+      "source": "衛生福利部",
+      "image_url": "",
+      "tags": [
+        "急救"
+      ]
+    },
+    {
+      "id": "tw-life-08",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "地震避難三步驟的口訣是什麼？",
+      "options": [
+        "站好、扶牆、閉眼",
+        "開門、關燈、躲桌下",
+        "跑、跳、躲",
+        "趴下、掩護、穩住"
+      ],
+      "correct_index": 3,
+      "explanation": "地震時應趴下、掩護、穩住，保護頭頸。",
+      "source": "內政部消防署",
+      "image_url": "",
+      "tags": [
+        "防災"
+      ]
+    },
+    {
+      "id": "tw-life-09",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "台灣民法規定成年年齡是幾歲？",
+      "options": [
+        "18 歲",
+        "20 歲",
+        "21 歲",
+        "16 歲"
+      ],
+      "correct_index": 0,
+      "explanation": "民法成年年齡自 2023 年起下修為 18 歲。",
+      "source": "法務部",
+      "image_url": "",
+      "tags": [
+        "法律"
+      ]
+    },
+    {
+      "id": "tw-life-10",
+      "category": "生活常識",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "台灣一般成人護照效期是幾年？",
+      "options": [
+        "7 年",
+        "10 年",
+        "15 年",
+        "5 年"
+      ],
+      "correct_index": 1,
+      "explanation": "年滿 18 歲者護照效期為 10 年。",
+      "source": "外交部領事事務局",
+      "image_url": "",
+      "tags": [
+        "證件"
+      ]
+    },
+    {
+      "id": "tw-food-01",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "珍珠奶茶發源於哪裡？",
+      "options": [
+        "香港",
+        "日本",
+        "台灣",
+        "泰國"
+      ],
+      "correct_index": 2,
+      "explanation": "珍珠奶茶源自台灣，現已風行全球。",
+      "source": "經濟部商業發展署",
+      "image_url": "",
+      "tags": [
+        "飲品"
+      ]
+    },
+    {
+      "id": "tw-food-02",
+      "category": "飲食節慶",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "端午節的傳統活動包含吃粽子與划龍舟。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "端午節在農曆五月五日，吃粽子、划龍舟是代表習俗。",
+      "source": "文化部台灣大百科",
+      "image_url": "",
+      "tags": [
+        "節慶"
+      ]
+    },
+    {
+      "id": "tw-food-03",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "冬至傳統上會吃什麼象徵團圓？",
+      "options": [
+        "粽子",
+        "年糕",
+        "月餅",
+        "湯圓"
+      ],
+      "correct_index": 3,
+      "explanation": "冬至吃湯圓象徵團圓與添歲。",
+      "source": "文化部台灣大百科",
+      "image_url": "",
+      "tags": [
+        "節慶"
+      ]
+    },
+    {
+      "id": "tw-food-04",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "蚵仔煎的「蚵仔」指的是什麼？",
+      "options": [
+        "牡蠣",
+        "蝦仁",
+        "花枝",
+        "蛤蜊"
+      ],
+      "correct_index": 0,
+      "explanation": "蚵仔就是牡蠣，是台灣沿海重要養殖海鮮。",
+      "source": "農業部漁業署",
+      "image_url": "",
+      "tags": [
+        "小吃"
+      ]
+    },
+    {
+      "id": "tw-food-05",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "中元節是農曆幾月幾日？",
+      "options": [
+        "五月五日",
+        "七月十五",
+        "八月十五",
+        "正月十五"
+      ],
+      "correct_index": 1,
+      "explanation": "中元節在農曆七月十五，民間舉行普渡祭祀。",
+      "source": "文化部台灣大百科",
+      "image_url": "",
+      "tags": [
+        "節慶"
+      ]
+    },
+    {
+      "id": "tw-food-06",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "客家擂茶主要把哪些材料擂磨成粉沖泡？",
+      "options": [
+        "米、豆、麥",
+        "薑、蒜、辣椒",
+        "茶葉、芝麻、花生",
+        "咖啡、可可、牛奶"
+      ],
+      "correct_index": 2,
+      "explanation": "擂茶以茶葉、芝麻、花生等擂磨成粉，加熱水沖泡。",
+      "source": "客家委員會",
+      "image_url": "",
+      "tags": [
+        "客家飲食"
+      ]
+    },
+    {
+      "id": "tw-food-07",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "鳳梨酥的傳統內餡主要是什麼？",
+      "options": [
+        "芋頭泥",
+        "綠豆沙",
+        "紅豆沙",
+        "鳳梨餡"
+      ],
+      "correct_index": 3,
+      "explanation": "鳳梨酥以鳳梨製成的餡料為主，常加入冬瓜調整口感。",
+      "source": "經濟部商業發展署",
+      "image_url": "",
+      "tags": [
+        "伴手禮"
+      ]
+    },
+    {
+      "id": "tw-food-08",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "東方美人茶（膨風茶）以哪個地區產區最知名？",
+      "options": [
+        "新竹北埔、峨眉",
+        "嘉義阿里山",
+        "台東鹿野",
+        "南投鹿谷"
+      ],
+      "correct_index": 0,
+      "explanation": "東方美人茶以新竹北埔、峨眉一帶產區最具代表性。",
+      "source": "農業部茶及飲料作物改良場",
+      "image_url": "",
+      "tags": [
+        "茶"
+      ]
+    },
+    {
+      "id": "tw-food-09",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "大甲媽祖遶境進香傳統上在農曆幾月舉行？",
+      "options": [
+        "正月",
+        "三月",
+        "七月",
+        "九月"
+      ],
+      "correct_index": 1,
+      "explanation": "大甲鎮瀾宮媽祖遶境於農曆三月舉行，俗稱「三月瘋媽祖」。",
+      "source": "文化部文化資產局",
+      "image_url": "",
+      "tags": [
+        "信仰"
+      ]
+    },
+    {
+      "id": "tw-food-10",
+      "category": "飲食節慶",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "鹽水蜂炮在哪個節日施放？",
+      "options": [
+        "端午節",
+        "中秋節",
+        "元宵節",
+        "重陽節"
+      ],
+      "correct_index": 2,
+      "explanation": "台南鹽水蜂炮於元宵節施放，是重要民俗活動。",
+      "source": "臺南市政府觀光旅遊局",
+      "image_url": "",
+      "tags": [
+        "民俗"
+      ]
+    },
+    {
+      "id": "tw-tech-01",
+      "category": "科技與防詐",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "陌生來電要求匯款時，應先掛斷並撥 165 查證。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "先掛斷、再查證，是防詐基本原則。",
+      "source": "內政部警政署 165 全民防騙網",
+      "image_url": "",
+      "tags": [
+        "防詐"
+      ]
+    },
+    {
+      "id": "tw-tech-02",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "下列哪一種密碼最不安全？",
+      "options": [
+        "隨機字串",
+        "密碼管理器產生",
+        "長句加符號",
+        "生日加姓名"
+      ],
+      "correct_index": 3,
+      "explanation": "生日、姓名等個人資料容易被猜測，不宜當密碼。",
+      "source": "數位發展部資通安全署",
+      "image_url": "",
+      "tags": [
+        "資安"
+      ]
+    },
+    {
+      "id": "tw-tech-03",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "收到中獎通知卻被要求先付手續費，這通常是？",
+      "options": [
+        "詐騙警訊",
+        "銀行規定",
+        "政府通知",
+        "正常流程"
+      ],
+      "correct_index": 0,
+      "explanation": "要求先付款才能領獎是常見詐騙手法。",
+      "source": "內政部警政署 165 全民防騙網",
+      "image_url": "",
+      "tags": [
+        "防詐"
+      ]
+    },
+    {
+      "id": "tw-tech-04",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "下列何者是釣魚網站常見特徵？",
+      "options": [
+        "支援信用卡付款",
+        "網址拼字與官方略有不同",
+        "頁面載入很快",
+        "有客服電話"
+      ],
+      "correct_index": 1,
+      "explanation": "釣魚網站常以相似網址冒充官方，輸入帳密前務必核對。",
+      "source": "數位發展部資通安全署",
+      "image_url": "",
+      "tags": [
+        "資安"
+      ]
+    },
+    {
+      "id": "tw-tech-05",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "開啟雙重驗證（2FA）的主要作用是什麼？",
+      "options": [
+        "自動備份",
+        "讓網速變快",
+        "增加登入安全",
+        "減少廣告"
+      ],
+      "correct_index": 2,
+      "explanation": "雙重驗證讓攻擊者即使拿到密碼也難以登入。",
+      "source": "數位發展部資通安全署",
+      "image_url": "",
+      "tags": [
+        "資安"
+      ]
+    },
+    {
+      "id": "tw-tech-06",
+      "category": "科技與防詐",
+      "type": "true_false",
+      "difficulty": 2,
+      "question": "使用公共 Wi-Fi 登入網路銀行很安全，不必擔心。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "公共 Wi-Fi 可能被竊聽，金融操作應改用行動網路。",
+      "source": "數位發展部資通安全署",
+      "image_url": "",
+      "tags": [
+        "資安"
+      ]
+    },
+    {
+      "id": "tw-tech-07",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "親友用視訊要求借錢匯款，最安全的作法是？",
+      "options": [
+        "請對方傳身分證照片",
+        "匯一半就好",
+        "立刻匯款",
+        "先回撥對方原號碼確認"
+      ],
+      "correct_index": 3,
+      "explanation": "AI 深偽可仿冒聲音影像，應以原號碼回撥或當面確認。",
+      "source": "內政部警政署 165 全民防騙網",
+      "image_url": "",
+      "tags": [
+        "防詐"
+      ]
+    },
+    {
+      "id": "tw-tech-08",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "資料備份「3-2-1 原則」指的是什麼？",
+      "options": [
+        "3 份備份、2 種媒介、1 份異地",
+        "3 天備份 2 次、1 次還原",
+        "3 台電腦、2 支手機、1 個帳號",
+        "3 個密碼、2 次驗證、1 次登入"
+      ],
+      "correct_index": 0,
+      "explanation": "3-2-1 原則：至少 3 份備份、2 種儲存媒介、1 份異地保存。",
+      "source": "數位發展部資通安全署",
+      "image_url": "",
+      "tags": [
+        "資安"
+      ]
+    },
+    {
+      "id": "tw-tech-09",
+      "category": "科技與防詐",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "網址開頭 HTTPS 的「S」代表什麼？",
+      "options": [
+        "Speed（速度）",
+        "Secure（安全）",
+        "Server（伺服器）",
+        "Search（搜尋）"
+      ],
+      "correct_index": 1,
+      "explanation": "HTTPS 的 S 是 Secure，表示連線經過加密。",
+      "source": "數位發展部資通安全署",
+      "image_url": "",
+      "tags": [
+        "資安"
+      ]
+    },
+    {
+      "id": "tw-tech-10",
+      "category": "科技與防詐",
+      "type": "true_false",
+      "difficulty": 3,
+      "question": "簡訊驗證碼絕不能告訴任何人，即使對方自稱客服。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "驗證碼等同鑰匙，官方客服不會向你索取。",
+      "source": "內政部警政署 165 全民防騙網",
+      "image_url": "",
+      "tags": [
+        "防詐"
+      ]
+    }
+  ]
+}
