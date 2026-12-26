@@ -1,0 +1,1188 @@
+{
+  "pack_id": "sel-assessment-demo",
+  "name": "社會情緒學習驗收（示範題庫）",
+  "version": "1.0",
+  "language": "zh-Hant",
+  "questions": [
+    {
+      "id": "sel-sa-01",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "身體掃描練習的主要目的是什麼？",
+      "options": [
+        "覺察身體訊號與情緒的連結",
+        "訓練柔軟度",
+        "幫助入睡",
+        "治療身體疾病"
+      ],
+      "correct_index": 0,
+      "explanation": "身體掃描引導注意力走過身體各部位，觀察緊、鬆、溫、重，連上情緒詞彙。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶一",
+      "image_url": "",
+      "tags": [
+        "身體掃描"
+      ]
+    },
+    {
+      "id": "sel-sa-02",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "「沒有對錯的感受，只有真實的感受」是什麼意思？",
+      "options": [
+        "只有正面感受才被接納",
+        "真實感受都有效，不需先評判自己",
+        "不要表達感受",
+        "感受必須立刻改掉"
+      ],
+      "correct_index": 1,
+      "explanation": "覺得累、不甘心或沒感覺都是有效的覺察，心理安全是成長的起點。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章課堂最高原則",
+      "image_url": "",
+      "tags": [
+        "心理安全"
+      ]
+    },
+    {
+      "id": "sel-sa-03",
+      "category": "自我覺察",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "情緒命名，是把感受說成具體的詞彙，例如「我現在是焦慮」。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "能說出「我現在其實是焦慮，不只是煩」，是自我覺察的重要一步。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情緒命名"
+      ]
+    },
+    {
+      "id": "sel-sa-04",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "上課前發現胸口發緊、肩膀聳起來，這代表什麼？",
+      "options": [
+        "自己不適合上課",
+        "需要立刻離開教室",
+        "身體在提醒自己正處於緊張",
+        "身體出了大問題"
+      ],
+      "correct_index": 2,
+      "explanation": "身體訊號常比想法更早透露情緒，覺察它就是自我覺察。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "身體訊號"
+      ]
+    },
+    {
+      "id": "sel-sa-05",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "學員做完練習只說「還好、沒什麼感覺」，老師較好的引導是？",
+      "options": [
+        "跳過他不再理會",
+        "告訴他這樣不認真",
+        "要求他一定要說出情緒",
+        "問他今天最有感的一個小瞬間，或用天氣比喻心情"
+      ],
+      "correct_index": 3,
+      "explanation": "工具箱建議改問最有感的小瞬間，或用晴朗、多雲、毛毛雨作情緒橋樑。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶一",
+      "image_url": "",
+      "tags": [
+        "引導技巧"
+      ]
+    },
+    {
+      "id": "sel-sa-06",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "練英文怕講錯、胸口發緊。符合自我覺察的下一步是？",
+      "options": [
+        "先承認「我現在有點焦慮」，再決定怎麼練習",
+        "假裝完全不緊張",
+        "從此不開口",
+        "責備自己太沒用"
+      ],
+      "correct_index": 0,
+      "explanation": "先誠實看見情緒，而不是壓抑或自我責備。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-sa-07",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "「溫柔共學森林」大樹隱喻中，自我覺察對應哪個部位？",
+      "options": [
+        "枝葉",
+        "根",
+        "樹幹",
+        "果實"
+      ],
+      "correct_index": 1,
+      "explanation": "自我覺察是根，誠實看見身體狀態、情緒起伏與內在慣性。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "大樹隱喻"
+      ]
+    },
+    {
+      "id": "sel-sa-08",
+      "category": "自我覺察",
+      "type": "true_false",
+      "difficulty": 2,
+      "question": "自我覺察就是把負面情緒壓下去、不要感覺到。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "自我覺察是看見並接納情緒，不是壓抑它。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章課堂最高原則",
+      "image_url": "",
+      "tags": [
+        "概念辨識"
+      ]
+    },
+    {
+      "id": "sel-sa-09",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "量表題「在社大上課時能察覺緊張或放鬆」屬於哪個面向？",
+      "options": [
+        "人際技巧",
+        "自我管理",
+        "自我覺察",
+        "社會覺察"
+      ],
+      "correct_index": 2,
+      "explanation": "此題（Q1）測量對自身狀態的覺察，屬自我覺察面向。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表題項表",
+      "image_url": "",
+      "tags": [
+        "量表構念"
+      ]
+    },
+    {
+      "id": "sel-sa-10",
+      "category": "自我覺察",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "下列哪一句是「觀察」，而不是「評價」？",
+      "options": [
+        "我總是把事情搞砸",
+        "我就是學不會",
+        "我這個人很沒用",
+        "我發現自己肩膀很緊、呼吸很淺"
+      ],
+      "correct_index": 3,
+      "explanation": "描述身體與情緒狀態是觀察；給自己貼標籤是評價。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶一",
+      "image_url": "",
+      "tags": [
+        "觀察與評價"
+      ]
+    },
+    {
+      "id": "sel-sm-01",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "「三秒鐘停頓法」的正確做法是？",
+      "options": [
+        "默數 1、2、3 並慢長吐氣，再決定如何回應",
+        "閉上眼睛睡覺",
+        "轉身離開不再溝通",
+        "立刻反駁對方"
+      ],
+      "correct_index": 0,
+      "explanation": "在刺激與回應之間留三秒，把選擇權拿回自己手裡。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶二",
+      "image_url": "",
+      "tags": [
+        "三秒停頓"
+      ]
+    },
+    {
+      "id": "sel-sm-02",
+      "category": "自我管理",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "情緒本身沒有對錯，衝動出現時可以練習先停頓再回應。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "衝動很自然，停頓讓我們選擇回應方式。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶二",
+      "image_url": "",
+      "tags": [
+        "三秒停頓"
+      ]
+    },
+    {
+      "id": "sel-sm-03",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "桌遊競標快掏空現金、很想衝動加價時，先做什麼最符合自我管理？",
+      "options": [
+        "立刻加價搶下來",
+        "深呼吸停頓一下，再評估",
+        "責罵其他玩家",
+        "摔牌離場"
+      ],
+      "correct_index": 1,
+      "explanation": "桌遊競標是練習覺察衝動、停頓決策的真實情境。",
+      "source": "《社區大學 SEL 推廣工具箱》第三章桌遊案例",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-sm-04",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "皮拉提斯動作撐不住時，下列何者最符合自我管理？",
+      "options": [
+        "怪老師動作太難",
+        "憋氣硬撐到結束",
+        "誠實說累、主動退階調整",
+        "偷偷放棄不再來上課"
+      ],
+      "correct_index": 2,
+      "explanation": "允許退階、不代償硬扛，是身體版的自我管理。",
+      "source": "《社區大學 SEL 推廣工具箱》第三章皮拉提斯案例",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-sm-05",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "收到讓人生氣的訊息、很想立刻回嗆，應用三秒停頓法會怎麼做？",
+      "options": [
+        "截圖公開嘲笑對方",
+        "刪掉所有聯絡方式",
+        "秒回最狠的話",
+        "先不立刻回，停頓呼吸後再決定"
+      ],
+      "correct_index": 3,
+      "explanation": "追蹤調查中多數學員把停頓法用在不立刻回衝突訊息。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶二",
+      "image_url": "",
+      "tags": [
+        "生活實踐"
+      ]
+    },
+    {
+      "id": "sel-sm-06",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "「溫柔共學森林」中，自我管理對應大樹的哪個部位？",
+      "options": [
+        "樹幹",
+        "枝葉",
+        "果實",
+        "根"
+      ],
+      "correct_index": 0,
+      "explanation": "自我管理是樹幹，穩住衝動、調節壓力。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "大樹隱喻"
+      ]
+    },
+    {
+      "id": "sel-sm-07",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "國標社交舞「用微笑代替道歉」主要在調節什麼？",
+      "options": [
+        "舞步速度",
+        "緊張與自我責備",
+        "音樂音量",
+        "舞伴的身高差"
+      ],
+      "correct_index": 1,
+      "explanation": "微笑釋放舞伴與自己的緊張，減少怕拖累對方的防衛。",
+      "source": "《社區大學 SEL 推廣工具箱》第三章國標社交舞案例",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-sm-08",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "在刺激與反應之間留出空間，最主要的目的是？",
+      "options": [
+        "拖延所有事情",
+        "讓對方先道歉",
+        "把選擇權拿回自己手裡",
+        "證明自己是對的"
+      ],
+      "correct_index": 2,
+      "explanation": "停頓的意義是從自動反應，回到有意識的選擇。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶二",
+      "image_url": "",
+      "tags": [
+        "概念理解"
+      ]
+    },
+    {
+      "id": "sel-sm-09",
+      "category": "自我管理",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "被主管責備時心跳加速、呼吸變淺、手部用力。正確的處理順序是？",
+      "options": [
+        "壓抑情緒假裝沒事",
+        "立刻辭職",
+        "先反駁、再後悔",
+        "辨識身體前兆→停頓吐氣→選擇回應方式"
+      ],
+      "correct_index": 3,
+      "explanation": "先留意衝動的身體前兆，再停頓，最後決定怎麼說怎麼做。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶二",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-sm-10",
+      "category": "自我管理",
+      "type": "true_false",
+      "difficulty": 3,
+      "question": "自我管理的意思是永遠不能生氣。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "生氣是真實感受；自我管理是選擇表達與回應的方式。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章課堂最高原則",
+      "image_url": "",
+      "tags": [
+        "概念辨識"
+      ]
+    },
+    {
+      "id": "sel-soa-01",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "「無評價觀察」的第一步是什麼？",
+      "options": [
+        "先看懂對方，不急著評價",
+        "指出對方的錯誤",
+        "比較誰比較辛苦",
+        "立刻給對方建議"
+      ],
+      "correct_index": 0,
+      "explanation": "社會覺察練習不急著評價、先看懂對方的處境。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶三",
+      "image_url": "",
+      "tags": [
+        "無評價觀察"
+      ]
+    },
+    {
+      "id": "sel-soa-02",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "太極推手「聽勁」主要在感知什麼？",
+      "options": [
+        "對方的年齡",
+        "對方的重心與緊張",
+        "音樂節奏",
+        "自己的拳架好看與否"
+      ],
+      "correct_index": 1,
+      "explanation": "推手聽勁是透過接觸感知對方重心與緊張的社會覺察練習。",
+      "source": "《社區大學 SEL 推廣工具箱》第三章太極拳案例",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-soa-03",
+      "category": "社會覺察",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "竹北社大研究發現，社會覺察是學員五大核心能力中相對最弱的一項。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "教職員與學員前測都呈現社會覺察最弱，期末進步幅度居冠。",
+      "source": "《115 年度竹北社大 SEL 研究論文》研究結果",
+      "image_url": "",
+      "tags": [
+        "研究發現"
+      ]
+    },
+    {
+      "id": "sel-soa-04",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "換舞伴時對方動作比較慢，符合社會覺察的想法是？",
+      "options": [
+        "當眾糾正他",
+        "他一定不認真",
+        "他可能疲憊或緊張，先體諒再配合",
+        "直接換掉他"
+      ],
+      "correct_index": 2,
+      "explanation": "同理對方狀態，而不是先貼標籤。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-soa-05",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "同學笑著說「我沒事」，但眼眶泛紅。較適當的回應是？",
+      "options": [
+        "假裝沒看見走開",
+        "告訴其他同學他哭了",
+        "逼問他到底怎麼了",
+        "溫和表達關心，給他選擇要不要說的空間"
+      ],
+      "correct_index": 3,
+      "explanation": "察覺隱藏情緒後，溫和關心並尊重對方界線。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表 Q8 隱藏情緒解讀",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-soa-06",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "「溫柔共學森林」中，社會覺察對應大樹的哪個部位？",
+      "options": [
+        "枝葉",
+        "果實",
+        "根",
+        "樹幹"
+      ],
+      "correct_index": 0,
+      "explanation": "社會覺察是枝葉，感受他人情緒、立場與環境脈絡。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "大樹隱喻"
+      ]
+    },
+    {
+      "id": "sel-soa-07",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "走讀時體諒偏鄉農場垃圾清運不易，這屬於哪種能力？",
+      "options": [
+        "自我管理",
+        "社會覺察",
+        "負責任決策",
+        "人際技巧"
+      ],
+      "correct_index": 1,
+      "explanation": "理解他人與環境脈絡的限制，是社會覺察。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-soa-08",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "研究中「禮貌互動分數高、隱藏情緒解讀分數低」的反差說明什麼？",
+      "options": [
+        "學員都不想填問卷",
+        "成人不禮貌",
+        "表面禮貌容易，深層情緒讀取較難",
+        "量表有問題"
+      ],
+      "correct_index": 2,
+      "explanation": "Q9 禮貌互動居首、Q8 隱藏情緒最低，顯示深層讀取是痛點。",
+      "source": "《115 年度竹北社大 SEL 研究論文》研究結果",
+      "image_url": "",
+      "tags": [
+        "研究發現"
+      ]
+    },
+    {
+      "id": "sel-soa-09",
+      "category": "社會覺察",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "無評價觀察與「同情」最大的不同是？",
+      "options": [
+        "同情比較高級",
+        "兩者完全相同",
+        "無評價觀察要居高臨下",
+        "無評價觀察先理解處境，不急著評斷或施捨"
+      ],
+      "correct_index": 3,
+      "explanation": "社會覺察強調放下預設批判、理解脈絡。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習法寶三",
+      "image_url": "",
+      "tags": [
+        "概念理解"
+      ]
+    },
+    {
+      "id": "sel-soa-10",
+      "category": "社會覺察",
+      "type": "true_false",
+      "difficulty": 3,
+      "question": "社會覺察就是要猜中別人所有的想法。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "社會覺察是敏銳感受與理解脈絡，不是讀心術。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "概念辨識"
+      ]
+    },
+    {
+      "id": "sel-rs-01",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "雙人傾聽反述的常用句型是？",
+      "options": [
+        "我聽見你說……",
+        "你這樣不對",
+        "換我說了",
+        "我覺得你應該……"
+      ],
+      "correct_index": 0,
+      "explanation": "先溫暖覆述對方所說，確認理解，再表達自己。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習",
+      "image_url": "",
+      "tags": [
+        "傾聽反述"
+      ]
+    },
+    {
+      "id": "sel-rs-02",
+      "category": "人際技巧",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "尊重與自己不同的想法，仍然可以保持互動。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 0,
+      "explanation": "尊重異見是人際技巧與公民素養的關鍵（量表 Q14）。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表 Q14",
+      "image_url": "",
+      "tags": [
+        "尊重異見"
+      ]
+    },
+    {
+      "id": "sel-rs-03",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "分組實作前先訂「不批評公約」，主要目的是？",
+      "options": [
+        "讓老師比較輕鬆",
+        "建立心理安全，讓大家敢開口試錯",
+        "加快完成速度",
+        "選出最強的組員"
+      ],
+      "correct_index": 1,
+      "explanation": "安全網讓成人放下怕丟臉的防線，敢於嘗試。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章四個黃金切入點",
+      "image_url": "",
+      "tags": [
+        "心理安全"
+      ]
+    },
+    {
+      "id": "sel-rs-04",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "下列何者是友善互動的表現？",
+      "options": [
+        "只跟熟人說話",
+        "打斷對方說話",
+        "以尊重友善的方式與夥伴互動",
+        "嘲笑別人的作品"
+      ],
+      "correct_index": 2,
+      "explanation": "尊重友善互動是量表 Q9，人際技巧的基礎。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表 Q9",
+      "image_url": "",
+      "tags": [
+        "友善互動"
+      ]
+    },
+    {
+      "id": "sel-rs-05",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "與夥伴意見衝突時，符合人際技巧的開場是？",
+      "options": [
+        "算了不做了",
+        "找其他人來評理",
+        "你每次都這樣",
+        "我注意到我們看法不同，我想先聽聽你的想法"
+      ],
+      "correct_index": 3,
+      "explanation": "主動溝通找解方，用「我訊息」開啟對話（量表 Q4）。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表 Q4 衝突溝通",
+      "image_url": "",
+      "tags": [
+        "衝突溝通"
+      ]
+    },
+    {
+      "id": "sel-rs-06",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "夥伴表達完不同意見後，下一步較好的是？",
+      "options": [
+        "先覆述確認他的意思，再表達自己的看法",
+        "沉默不理",
+        "私下抱怨",
+        "立刻反駁"
+      ],
+      "correct_index": 0,
+      "explanation": "傾聽反述確認理解，能降低誤會與防衛。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章微練習",
+      "image_url": "",
+      "tags": [
+        "傾聽反述"
+      ]
+    },
+    {
+      "id": "sel-rs-07",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "「溫柔共學森林」中，人際技巧對應大樹的哪個部位？",
+      "options": [
+        "根",
+        "枝幹交錯",
+        "果實",
+        "樹幹"
+      ],
+      "correct_index": 1,
+      "explanation": "人際技巧是枝幹交錯，建立安全與尊重界線、互惠合作。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "大樹隱喻"
+      ]
+    },
+    {
+      "id": "sel-rs-08",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "兩人一組採集植材後互相說出感謝，這練習的是？",
+      "options": [
+        "體力",
+        "競爭速度",
+        "建立連結與互惠關係",
+        "記憶力"
+      ],
+      "correct_index": 2,
+      "explanation": "表達感謝能強化夥伴連結與班級歸屬感。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-rs-09",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "國標社交舞練習前先做「雙人邊界確認」，目的是？",
+      "options": [
+        "分配音樂",
+        "練習記舞步",
+        "決定誰跳得比較好",
+        "尊重彼此身體界線，建立安全感"
+      ],
+      "correct_index": 3,
+      "explanation": "界線確認是人際技巧中尊重與安全的重要一環。",
+      "source": "《社區大學 SEL 推廣工具箱》第三章國標社交舞案例",
+      "image_url": "",
+      "tags": [
+        "界線"
+      ]
+    },
+    {
+      "id": "sel-rs-10",
+      "category": "人際技巧",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "討論時對方情緒激動、聲音變大，較好的處理是？",
+      "options": [
+        "先穩住自己、傾聽他的感受，約定冷靜後再談",
+        "立刻判定他輸了",
+        "叫其他人不要理他",
+        "跟著提高音量"
+      ],
+      "correct_index": 0,
+      "explanation": "先安頓情緒再溝通，是衝突溝通的核心。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章課堂最高原則",
+      "image_url": "",
+      "tags": [
+        "衝突溝通"
+      ]
+    },
+    {
+      "id": "sel-rdm-01",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "負責任的決策會考慮哪些面向？",
+      "options": [
+        "只考慮自己方便",
+        "自己、他人、公平與環境影響",
+        "只考慮價格",
+        "只考慮速度"
+      ],
+      "correct_index": 1,
+      "explanation": "綜合考量自己、他人、公平與永續，做出有意識的選擇。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "概念辨識"
+      ]
+    },
+    {
+      "id": "sel-rdm-02",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "調製精油時考慮濃度會不會刺激他人皮膚，這屬於？",
+      "options": [
+        "自我管理",
+        "自我覺察",
+        "負責任決策",
+        "社會覺察"
+      ],
+      "correct_index": 2,
+      "explanation": "考慮自己的選擇對他人的影響，是負責任決策。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-rdm-03",
+      "category": "負責任決策",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "負責任決策只需要考慮自己的利益就好。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "負責任決策要權衡他人、公平與長遠影響。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "概念辨識"
+      ]
+    },
+    {
+      "id": "sel-rdm-04",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "為社區活動發想減塑替代方案，主要練習哪種能力？",
+      "options": [
+        "人際技巧",
+        "自我管理",
+        "自我覺察",
+        "負責任決策"
+      ],
+      "correct_index": 3,
+      "explanation": "考慮環境永續與群體福祉的選擇，是負責任決策。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-rdm-05",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "走讀採果時捨棄門面景觀區、改赴後山，原因是？",
+      "options": [
+        "顧及景觀與後續使用者的權益",
+        "果子比較甜",
+        "老師規定不能問",
+        "後山比較近"
+      ],
+      "correct_index": 0,
+      "explanation": "權衡自身需求與公共景觀，是負責任決策的實例。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-rdm-06",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "「溫柔共學森林」中，負責任決策對應大樹的哪個部位？",
+      "options": [
+        "枝葉",
+        "果實",
+        "根",
+        "樹幹"
+      ],
+      "correct_index": 1,
+      "explanation": "負責任決策是果實，是前面四種能力累積後的成果。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "大樹隱喻"
+      ]
+    },
+    {
+      "id": "sel-rdm-07",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "芳療課連續四週討論產品安全、團隊公平、活動減塑，訓練的是？",
+      "options": [
+        "銷售技巧",
+        "手作速度",
+        "決策兩難的權衡思辨",
+        "記憶配方"
+      ],
+      "correct_index": 2,
+      "explanation": "海報思辨讓學員練習在兩難中權衡價值。",
+      "source": "《社區大學 SEL 推廣工具箱》第三章芳療案例",
+      "image_url": "",
+      "tags": [
+        "決策思辨"
+      ]
+    },
+    {
+      "id": "sel-rdm-08",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "社區活動預算有限，要兼顧長輩交通接送與環保餐具，較負責任的做法是？",
+      "options": [
+        "取消活動",
+        "不告訴任何人直接決定",
+        "只選最便宜的",
+        "盤點影響與優先序，邀請相關人一起討論取捨"
+      ],
+      "correct_index": 3,
+      "explanation": "困難決策要考慮影響、公平並徵詢相關人意見。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表 Q20 困難決策",
+      "image_url": "",
+      "tags": [
+        "情境應用"
+      ]
+    },
+    {
+      "id": "sel-rdm-09",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "做重要決定前徵詢他人意見，與獨立判斷的關係是？",
+      "options": [
+        "徵詢是蒐集觀點，最後仍由自己負責選擇",
+        "一定要照別人的話做",
+        "永遠不要問別人",
+        "徵詢就代表沒主見"
+      ],
+      "correct_index": 0,
+      "explanation": "量表 Q5 測量徵詢意願；負責任決策兼顧多元觀點與自主承擔。",
+      "source": "《115 年度竹北社大 SEL 研究論文》量表 Q5",
+      "image_url": "",
+      "tags": [
+        "概念理解"
+      ]
+    },
+    {
+      "id": "sel-rdm-10",
+      "category": "負責任決策",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "下列何者最能展現「承擔選擇的長遠影響」？",
+      "options": [
+        "做完決定就不管結果",
+        "消費與公共事務上考慮對家庭、社區與環境的後續影響",
+        "只看眼前好處",
+        "把責任推給別人"
+      ],
+      "correct_index": 1,
+      "explanation": "負責任決策延伸到日常消費與公共參與的長遠影響。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章溫柔共學森林",
+      "image_url": "",
+      "tags": [
+        "生活實踐"
+      ]
+    },
+    {
+      "id": "sel-ci-01",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "SEL 融入式微練習每堂課大約進行多久？",
+      "options": [
+        "整堂課",
+        "1 分鐘",
+        "10 至 15 分鐘",
+        "1 小時"
+      ],
+      "correct_index": 2,
+      "explanation": "不另開專班，在常態課程中嵌入每堂 10 至 15 分鐘微練習。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章方法篇",
+      "image_url": "",
+      "tags": [
+        "微練習"
+      ]
+    },
+    {
+      "id": "sel-ci-02",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "「先安頓心緒，再傳授知識」的意思是？",
+      "options": [
+        "不用教知識",
+        "只聊天不上課",
+        "先考試再上課",
+        "先讓學員情緒著陸，再進入專業學習"
+      ],
+      "correct_index": 3,
+      "explanation": "學員帶著疲憊進教室，先安頓身心，學習更專注。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章課堂最高原則",
+      "image_url": "",
+      "tags": [
+        "核心理念"
+      ]
+    },
+    {
+      "id": "sel-ci-03",
+      "category": "課程影響與生活實踐",
+      "type": "true_false",
+      "difficulty": 1,
+      "question": "SEL 是心理治療，需要心理師才能帶領。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "SEL 是生活素養教育，不是心理治療；講師是溫柔引導者。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章破除迷思",
+      "image_url": "",
+      "tags": [
+        "概念辨識"
+      ]
+    },
+    {
+      "id": "sel-ci-04",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "下列何者「不是」微練習的四個黃金切入點？",
+      "options": [
+        "課後考試排名",
+        "課前情緒著陸",
+        "課中遇見卡關",
+        "課末反思定錨"
+      ],
+      "correct_index": 0,
+      "explanation": "四切入點為課前著陸、課中卡關、互動安全網、課末反思。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章四個黃金切入點",
+      "image_url": "",
+      "tags": [
+        "方法知識"
+      ]
+    },
+    {
+      "id": "sel-ci-05",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "《茶道 × SEL》五堂模組的學習順序是？",
+      "options": [
+        "帶回生活→感受他人→感受外在→感受內在→聽見自己",
+        "聽見自己→感受內在→感受外在→感受他人→帶回生活",
+        "感受外在→聽見自己→帶回生活→感受內在→感受他人",
+        "感受他人→聽見自己→感受內在→帶回生活→感受外在"
+      ],
+      "correct_index": 1,
+      "explanation": "五堂由內而外：聽見自己、感受內在、感受外在、感受他人、帶回生活。",
+      "source": "《社區大學 SEL 推廣工具箱》第四章旗艦模組",
+      "image_url": "",
+      "tags": [
+        "茶道模組"
+      ]
+    },
+    {
+      "id": "sel-ci-06",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "「三層漣漪效應」的擴散順序是？",
+      "options": [
+        "家庭→職場→學校",
+        "公民社會→社區大學→溫柔課堂",
+        "溫柔課堂→共好社區大學→韌性公民社會",
+        "社區大學→溫柔課堂→公民社會"
+      ],
+      "correct_index": 2,
+      "explanation": "微練習由課堂擴散到社大，再到公民社會。",
+      "source": "《社區大學 SEL 推廣工具箱》第一章三層漣漪效應",
+      "image_url": "",
+      "tags": [
+        "核心理念"
+      ]
+    },
+    {
+      "id": "sel-ci-07",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "英語班「課末三問」包含下列哪一組？",
+      "options": [
+        "單字、文法、發音",
+        "出席、遲到、請假",
+        "考幾分、排名、獎勵",
+        "最開心的一件事、最卡住處、下次想挑戰"
+      ],
+      "correct_index": 3,
+      "explanation": "課末三問協助學員反思並定錨學習經驗。",
+      "source": "《社區大學 SEL 推廣工具箱》第二章四個黃金切入點",
+      "image_url": "",
+      "tags": [
+        "課末反思"
+      ]
+    },
+    {
+      "id": "sel-ci-08",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "研究中 14 個融入示範班與 77 個常態班的比較，配對單位是什麼？",
+      "options": [
+        "班級",
+        "講師",
+        "學群",
+        "個別學員"
+      ],
+      "correct_index": 0,
+      "explanation": "匿名施測以班級為配對單位，反映群體趨勢而非個人進步。",
+      "source": "《115 年度竹北社大 SEL 研究論文》研究方法",
+      "image_url": "",
+      "tags": [
+        "研究知識"
+      ]
+    },
+    {
+      "id": "sel-ci-09",
+      "category": "課程影響與生活實踐",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "學員版 SEL 量表 20 題的構念組成是？",
+      "options": [
+        "五大核心能力 20 題",
+        "五大核心能力 16 題＋課程影響 4 題",
+        "課程影響 20 題",
+        "自我覺察 10 題＋人際技巧 10 題"
+      ],
+      "correct_index": 1,
+      "explanation": "量表涵蓋 CASEL 五大能力 16 題與新增課程影響 4 題。",
+      "source": "《115 年度竹北社大 SEL 研究論文》研究工具",
+      "image_url": "",
+      "tags": [
+        "量表構念"
+      ]
+    },
+    {
+      "id": "sel-ci-10",
+      "category": "課程影響與生活實踐",
+      "type": "true_false",
+      "difficulty": 3,
+      "question": "前後測結果可以判定每一位學員個人的進步幅度。",
+      "options": [
+        "是",
+        "否"
+      ],
+      "correct_index": 1,
+      "explanation": "匿名施測、班級配對，不能據此判定個別學員進步。",
+      "source": "《115 年度竹北社大 SEL 研究論文》研究方法",
+      "image_url": "",
+      "tags": [
+        "研究知識"
+      ]
+    }
+  ]
+}
